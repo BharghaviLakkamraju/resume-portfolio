@@ -1,0 +1,80 @@
+body{
+    background-color: #454040;
+    color: #FFF8EC;
+}
+h2{
+    font-size: 20px;
+    color: #FFF8EC;
+    font-weight: bolder;
+    
+
+}
+
+.profile-img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+
+p{
+    text-align: justify;
+}
+.container{
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-self: center;
+    gap: 50px;
+    align-items: flex-start; 
+}
+
+.first_div{
+    flex: 2;
+}
+.second_div{
+    flex: 1;
+    margin-bottom: 5px;
+}
+/* default = mobile */
+.contact {
+    margin-top: 0;
+}
+
+/* desktop only */
+@media (min-width: 769px) {
+    .contact {
+        margin-top: 140px;
+    }
+}
+.second_div hr {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+a {
+    position: relative;
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header {
+        order: 1;
+    }
+
+    .contact {
+        order: 2;
+    }
+
+    .first_div {
+        order: 3;
+    }
+
+    .second_div {
+        order: 4;
+    }
+}

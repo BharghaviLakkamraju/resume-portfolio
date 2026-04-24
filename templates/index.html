@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bharghavi Lakkamraju</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link
+            rel="stylesheet" 
+            href="{{ url_for('static', filename='style.css') }}">
+        <style>
+            #carouselExampleIndicators{
+                margin-top: 10px;
+                align-items: center;
+
+            }
+            .card{
+
+                align-items: flex-start;
+                justify-content: flex-start;
+                background-color: #262626;
+                position: relative;
+                z-index: 1;
+            }
+            .carousel-inner{
+                color: #FFF8EC;
+                margin-top: 0;
+                
+            }
+            .section{
+                margin-bottom: 20px;
+                margin-top: 10px;
+                align-items: center;
+                gap: 20px;
+            }
+            .carousel-item{
+                margin-top: 0;
+                align-items: flex-start;
+                justify-content: flex-start;
+                pointer-events: auto;
+            }
+            a {
+                position: relative;
+                z-index: 10;
+            }
+
+        </style>
+
+    </head>
+    <body>
+        <div class="container">
+            <div class="first_div">
+                <div class="section header">
+                    <img src="{{ url_for('static', filename='images/Bharghavi_Lakkamraju_image.JPG') }}" class="profile-img">
+                    <div>
+                        <h2>Bharghavi Lakkamraju</h2>
+                        <p>Python Automation Engineer</p>
+                    </div>
+                </div>
+
+                <hr width="100%" size="3" color="green">
+
+                <div class="section">
+                    <h3>Professional Summary</h3>
+                        <div>
+                            <p><b>Python Engineer </b>
+                                with 3 years of experience building automation solutions and working with backend systems 
+                                using <b>Python.</b> Skilled in developing scalable automation frameworks using PyTest and Selenium, 
+                                with strong expertise in RESTful APIs and backend workflows. 
+                                Experienced in debugging, problem-solving, and <b>version control (Git)</b> with exposure to cloud environments and CI/CD pipelines. 
+                                Currently expanding expertise in Data Science and GenAI, with hands-on projects using <b>Streamlit</b> and <b>LangChain.</b>
+                            </p>
+                        </div>
+                </div>
+
+                <hr width="100%" size="3" color="green">
+
+                <div class="section">
+                    <h3>Skills</h3>
+                    <div>
+                        <ul>
+                            <li><b>Programming & Scripting: </b>Python, PowerShell</li>
+                            <li><b>Web Development: </b>Flask, HTML, CSS</li>
+                            <li><b>Automation: </b>PyTest, Selenium WebDriver</li>
+                            <li><b>API & Data Handling: </b> RESTful APIs, API Testing, JSON Validation</li>
+                            <li><b>Tools & Version Control: </b> Git, GitHub</li>
+                            <li><b>Cloud & DevOps: </b> Azure(Basics), CI/CD Exposure</li>
+                        </ul>
+                    </div>  
+                </div >
+
+                <hr width="100%" size="3" color="green">
+
+                <div class="section">
+                    <h3>Education</h3>
+                    <div>
+                        <p style="font-size: larger;">Bachelor of Technology(ECE)</p>
+                        <p>QIS College of Engineering and Technology -2022</p>
+                    </div>
+                </div>
+
+                <hr width="100%" size="3" color="green">
+
+                <div class="section">
+                    <h3>Certifications</h3>
+                    <div>
+                        <ul>
+                            <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+                            <li>ISTQB Foundation level certified</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="second_div">
+                <div class="contact">
+                    <h2>Contact</h2>
+                    <p>Email: bargavilakkamraju@gmail.com</p>
+                    <p>phone: 8374296940</p>
+                    <p>linkedin: <a href="https://www.linkedin.com/in/bharghavi-lakkamraju-549086224" target="_blank">Bharghavi_Lakkamraju</a></p>
+                </div>
+                <hr width="100%" size="3" color="green">
+                <div class="section">
+                    <h3>Projects</h3>
+                </div>
+                <div class="card" style="width: 30rem;">
+                    <div id="carouselExampleIndicators" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <h3>Python Automation Engineer</h3>
+                                <p><b>Company: </b>virtusa consulting services pvt ltd (2022-Present)</p>
+                                <ul>
+                                    <li>Designed and executed end-to-end automated test workflows using Python, PyTest, and PowerShell, significantly reducing manual regression effort and improving execution efficiency.</li>
+                                    <li>Developed API-driven defect tracking and reporting dashboards by integrating REST APIs, enabling real-time defect visibility for QA teams and stakeholders.</li>
+                                    <li>Migrated manual test scenarios into automated test cases and structured execution workflows within ALM, improving test coverage, traceability, and maintainability.</li>
+                                    <li>Contributed to the development and enhancement of Pyverse, an internal Python- based automation framework, supporting scalable test execution and team-wide adoption.</li>
+                                    <li>Implemented and maintained automation scripts using Git and GitHub, following version control best practices to improve collaboration and code stability.</li>
+                                    <li>Leveraged GitHub Copilot for AI-assisted code suggestions and reviews while developing Python automation scripts, improving coding efficiency and code quality.</li>
+                                    <li>Applied Selenium WebDriver for UI automation to expand functional and regression test coverage across web applications.</li>
+                                </ul>
+                            </div>
+                            <div class="carousel-item">
+                                <h3>Personal Project -1</h3>
+                                <h4 style="font-size: medium;">Personal Portfolio Web Application (Flask)</h4>
+                                <ul>
+                                    <li>Developed a personal portfolio web application using Python and Flask to showcase professional profile, skills, and projects</li>
+                                    <li>Designed and structured web page using HTML and CSS for clear content presentation.</li>
+                                    <li>Implemented Navbar for projects to organize and navigate information efficiently.</li>
+                                    <li>Integrated backend logic with Flask to handle routing and dynamic content rendering.</li>
+                                    <li>Focused on clean UI layout and user-friendly design for better readability and accessibility</li>
+
+                                </ul>
+                        
+                            </div>
+                            <div class="carousel-item">
+                                <h3>Personal Project -2</h3>
+                                <h4 style="font-size: medium;">Amazon Price Monitoring & Notification System</h4>
+                                <ul>
+                                    <li>Developed a Python-based automation system to track product prices from e-commerce platforms.</li>
+                                    <li>Implemented logic to monitor price changes and trigger email notifications when prices drop below a defined threshold</li>
+                                    <li>Designed the system to support monitoring of multiple products using configurable inputs.</li>
+                                    <li>Structured the workflow for automated execution and efficient data handling.</li>
+                                    <li>Integrated email notifications using SMTP for real-time alerts.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/BharghaviLakkamraju/amazon-price-tracker" target="_blank">
+                                        View Project on GitHub
+                                    </a>
+                                    </p>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>
